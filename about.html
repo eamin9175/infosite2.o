@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  </head>
+   <style>
+    div a:hover {
+        background-color: rgb(190, 202, 24);
+        border-radius: 3px;
+
+    }
+  </style>
+  <body>
+    <!-- nav -->
+     <nav class="navbar navbar-expand-lg bg-info">
+  <div class="container-fluid mx-5">
+    <a class="navbar-brand" href="index.html">TTC RAJ</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav m-auto">
+        <a class="nav-link active" aria-current="page" href="index.html" target="_blank">Home</a>
+        <a class="nav-link" href="about.html" target="_blank">About</a>
+        <a class="nav-link" href="contact.html" target="_blank">Contact</a>
+        <a class="nav-link" href="faq.html" target="_blank">Faq</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- stuff profail -->
+<div class="container">
+    <h1 class="text-center">members</h1>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100">
+      <img src="Pic-1.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="Pic-1.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a short card.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="Pic-1.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- band detail -->
+
+<div class="container">
+    <h2 class="text-center py-5">Band Details</h2>
+    <div class="row">
+  <div class="col-sm-6 mb-3 mb-sm-0">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Special title treatment</h5>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate velit nulla autem eius, inventore officiis tenetur ab praesentium, iusto veniam molestiae excepturi voluptatem culpa accusamus. Dolorem beatae ratione culpa, harum iusto officia impedit, provident dolore ulm dolor sit, amet consectetur adipisicing elit. Cupiditate velit nulla autem eius, inventore officiis tenetur ab praesentium, iusto veniam molestiae excepturi voluptatem culpa am dolor sit, amet consectetur adipisicing elit. Cupiditate velit nulla autem eius, inventore officiis tenetur ab praesentium, iusto veniam molestiae excepturi voluptatem culpa alam sit m dolor sit, amet consectetur adipisicing elit. Cupiditate velit nulla autem eius, inventore officiis tenetur ab praesentium, iusto veniam molestiae excepturi voluptatem culpa aid praesentium molestias.</p>
+        
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">introduction</h5>
+        <img src="banner1.jpg" alt=""  width="100%" height="300px">
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3 class="text-center"><span id="date"></span>&nbsp;&nbsp;&nbsp;&nbsp;<span id="time"></span></h3>
+
+
+
+<!-- footer -->
+<footer class="container-fluid mt-5 bg-success d-flex justify-content-between align-items-center py-2">
+    <span class="text-light fw-bold">Al Rights Reserved &copy; Raj TTC</span>
+    <div>
+      <button type="button" class="btn btn-outline-success  rounded-circle">
+        <img src="icons8-google-48.png" alt="" width="25" height="25">
+      </button>
+      <button type="button" class="btn btn-outline-success  rounded-circle">
+        <img src="icons8-google-48.png" alt="" width="25" height="25">
+      </button>
+      <button type="button" class="btn btn-outline-success  rounded-circle">
+        <img src="icons8-google-48.png" alt="" width="25" height="25">
+      </button>
+      <button type="button" class="btn btn-outline-success  rounded-circle">
+        <img src="icons8-google-48.png" alt="" width="25" height="25">
+      </button>
+    </div>
+
+  </footer>
+<script>
+    function updateTime() {
+        const now = new Date();
+        const date = now.toLocaleDateString();
+        const time = now.toLocaleTimeString();
+        document.getElementById('date').textContent = date;
+        document.getElementById('time').textContent = time;
+    }
+    setInterval(updateTime, 1000);
+    updateTime();
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  </body>
+</html>
